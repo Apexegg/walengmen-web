@@ -1,13 +1,8 @@
 {
-  "stamp": "6cf34457ebccaa6bf97ea5d1b959b4c3aa8ae4cdc90de0216df4e2fa8565e30f",
+  "stamp": "8520ca45f5a6da8f1d33f398ab37ff76976e2f1bed201fe330191266781fb272",
   "source": "https://play.walengmen.com/walengmen",
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "rounds": [
-    {
-      "date": "2026-12-04",
-      "hash": "33235b78c13d00f3c07c75f5194fb1040cdcd3be668970c24ce52521bcb6da99",
-      "sourceHash": "b3bacf6ad10d31500ac380cf9be48ed3bbd28d9d23f28d1da7cf06f124076b66"
-    },
     {
       "date": "2026-12-05",
       "hash": "39e5e44504016bd597a94a13b5a7456905f3c9b972518ff034046a814bdfcf7f",
@@ -152,8 +147,13 @@
       "date": "2027-01-02",
       "hash": "9059a263eb4dbf662fb962407eaf313ce4e0d4b2daebfaa02d4dd7719a8f2a0b",
       "sourceHash": "77a6d7e14311607200a95fa8b0d966373c9d98961dd80624568bfea53306a56a"
+    },
+    {
+      "date": "2027-01-03",
+      "hash": "a7b41b7f52642736ac811502e96add1094090bc94f1bf78a82f4f2e36c62f1c1",
+      "sourceHash": "13858f617a58d3ee8761971d0239f54b1398e66971e75fff54fa628b9d513ec6"
     }
   ],
   "editions": 51,
-  "bytes": 48112445
+  "bytes": 47564608
 }
